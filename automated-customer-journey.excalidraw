@@ -1,0 +1,1150 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw-jetbrains-plugin",
+  "elements": [
+    {
+      "id": "title",
+      "type": "text",
+      "x": 600,
+      "y": 30,
+      "width": 600,
+      "height": 50,
+      "text": "AUTOMATED CUSTOMER JOURNEY",
+      "fontSize": 36,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "strokeColor": "#1e88e5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "subtitle",
+      "type": "text",
+      "x": 650,
+      "y": 90,
+      "width": 500,
+      "height": 30,
+      "text": "AI-Powered, 87% Faster, 3x Conversion",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "strokeColor": "#43a047",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": []
+    },
+    {
+      "id": "stage1-box",
+      "type": "rectangle",
+      "x": 100,
+      "y": 180,
+      "width": 280,
+      "height": 180,
+      "strokeColor": "#7b1fa2",
+      "backgroundColor": "#f3e5f5",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage1"
+      ],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 3,
+        "value": 12
+      }
+    },
+    {
+      "id": "stage1-title",
+      "type": "text",
+      "x": 120,
+      "y": 195,
+      "width": 240,
+      "height": 35,
+      "text": "1️⃣ INQUIRY (Instant)",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#7b1fa2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage1"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage1-ai",
+      "type": "text",
+      "x": 120,
+      "y": 235,
+      "width": 240,
+      "height": 25,
+      "text": "🤖 AI Lead Qualification Bot",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#d81b60",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage1"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage1-details",
+      "type": "text",
+      "x": 120,
+      "y": 270,
+      "width": 240,
+      "height": 75,
+      "text": "• 24/7 instant response\n• Asks qualifying questions\n• Scores lead (1-100)\n• Auto-books calendar\n⏱️ Time: 30 sec (was 24hrs)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage1"
+      ],
+      "lineHeight": 1.4
+    },
+    {
+      "id": "stage2-box",
+      "type": "rectangle",
+      "x": 420,
+      "y": 180,
+      "width": 280,
+      "height": 180,
+      "strokeColor": "#0288d1",
+      "backgroundColor": "#e1f5fe",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage2"
+      ],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 3,
+        "value": 12
+      }
+    },
+    {
+      "id": "stage2-title",
+      "type": "text",
+      "x": 440,
+      "y": 195,
+      "width": 240,
+      "height": 35,
+      "text": "2️⃣ DISCOVERY (1 Hour)",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#0288d1",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage2"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage2-ai",
+      "type": "text",
+      "x": 440,
+      "y": 235,
+      "width": 240,
+      "height": 25,
+      "text": "🎯 Pre-Qualified Call",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#d81b60",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage2"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage2-details",
+      "type": "text",
+      "x": 440,
+      "y": 270,
+      "width": 240,
+      "height": 75,
+      "text": "• AI pre-qualifies lead\n• Context already captured\n• Focused conversation\n• AI notes & summary\n⏱️ Time: 1hr (was 2hrs)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage2"
+      ],
+      "lineHeight": 1.4
+    },
+    {
+      "id": "stage3-box",
+      "type": "rectangle",
+      "x": 740,
+      "y": 180,
+      "width": 280,
+      "height": 180,
+      "strokeColor": "#fb8c00",
+      "backgroundColor": "#fff3e0",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage3"
+      ],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 3,
+        "value": 12
+      }
+    },
+    {
+      "id": "stage3-title",
+      "type": "text",
+      "x": 760,
+      "y": 195,
+      "width": 240,
+      "height": 35,
+      "text": "3️⃣ PROPOSAL (30 Min)",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#fb8c00",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage3"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage3-ai",
+      "type": "text",
+      "x": 760,
+      "y": 235,
+      "width": 240,
+      "height": 25,
+      "text": "🤖 AI Proposal Generator",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#d81b60",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage3"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage3-details",
+      "type": "text",
+      "x": 760,
+      "y": 270,
+      "width": 240,
+      "height": 75,
+      "text": "• Auto-generates proposal\n• Pulls relevant case studies\n• Calculates pricing\n• Includes timeline\n⏱️ Time: 30min (was 7hrs)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage3"
+      ],
+      "lineHeight": 1.4
+    },
+    {
+      "id": "stage4-box",
+      "type": "rectangle",
+      "x": 1060,
+      "y": 180,
+      "width": 280,
+      "height": 180,
+      "strokeColor": "#43a047",
+      "backgroundColor": "#e8f5e9",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage4"
+      ],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 3,
+        "value": 12
+      }
+    },
+    {
+      "id": "stage4-title",
+      "type": "text",
+      "x": 1080,
+      "y": 195,
+      "width": 240,
+      "height": 35,
+      "text": "4️⃣ CONTRACT (2 Hours)",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#43a047",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage4"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage4-ai",
+      "type": "text",
+      "x": 1080,
+      "y": 235,
+      "width": 240,
+      "height": 25,
+      "text": "⚡ Auto E-Signature",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#d81b60",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage4"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage4-details",
+      "type": "text",
+      "x": 1080,
+      "y": 270,
+      "width": 240,
+      "height": 75,
+      "text": "• Auto-generates contract\n• E-signature sent instantly\n• No back-and-forth\n• Legally binding\n⏱️ Time: 2hrs (was 2 days)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage4"
+      ],
+      "lineHeight": 1.4
+    },
+    {
+      "id": "stage5-box",
+      "type": "rectangle",
+      "x": 100,
+      "y": 420,
+      "width": 280,
+      "height": 180,
+      "strokeColor": "#e53935",
+      "backgroundColor": "#ffebee",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage5"
+      ],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 3,
+        "value": 12
+      }
+    },
+    {
+      "id": "stage5-title",
+      "type": "text",
+      "x": 120,
+      "y": 435,
+      "width": 240,
+      "height": 35,
+      "text": "5️⃣ PAYMENT (Instant)",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#e53935",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage5"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage5-ai",
+      "type": "text",
+      "x": 120,
+      "y": 475,
+      "width": 240,
+      "height": 25,
+      "text": "💳 Auto-Invoicing (Stripe)",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#d81b60",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage5"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage5-details",
+      "type": "text",
+      "x": 120,
+      "y": 510,
+      "width": 240,
+      "height": 75,
+      "text": "• Invoice sent on signature\n• Stripe payment link\n• Auto-receipts\n• Updates CRM\n⏱️ Time: Instant (was 1 day)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage5"
+      ],
+      "lineHeight": 1.4
+    },
+    {
+      "id": "stage6-box",
+      "type": "rectangle",
+      "x": 420,
+      "y": 420,
+      "width": 280,
+      "height": 180,
+      "strokeColor": "#7b1fa2",
+      "backgroundColor": "#f3e5f5",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage6"
+      ],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 3,
+        "value": 12
+      }
+    },
+    {
+      "id": "stage6-title",
+      "type": "text",
+      "x": 440,
+      "y": 435,
+      "width": 240,
+      "height": 35,
+      "text": "6️⃣ ONBOARDING (1 Day)",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#7b1fa2",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage6"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage6-ai",
+      "type": "text",
+      "x": 440,
+      "y": 475,
+      "width": 240,
+      "height": 25,
+      "text": "🚀 Client Portal Auto-Setup",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#d81b60",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage6"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage6-details",
+      "type": "text",
+      "x": 440,
+      "y": 510,
+      "width": 240,
+      "height": 75,
+      "text": "• Welcome email + video\n• Portal access granted\n• Kickoff call auto-scheduled\n• FAQ knowledge base\n⏱️ Time: 1 day (was 5 days)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage6"
+      ],
+      "lineHeight": 1.4
+    },
+    {
+      "id": "stage7-box",
+      "type": "rectangle",
+      "x": 740,
+      "y": 420,
+      "width": 280,
+      "height": 180,
+      "strokeColor": "#0288d1",
+      "backgroundColor": "#e1f5fe",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage7"
+      ],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 3,
+        "value": 12
+      }
+    },
+    {
+      "id": "stage7-title",
+      "type": "text",
+      "x": 760,
+      "y": 435,
+      "width": 240,
+      "height": 35,
+      "text": "7️⃣ DELIVERY (4-8 Weeks)",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#0288d1",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage7"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage7-ai",
+      "type": "text",
+      "x": 760,
+      "y": 475,
+      "width": 240,
+      "height": 25,
+      "text": "🛠️ Templated + AI Library",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#d81b60",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage7"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage7-details",
+      "type": "text",
+      "x": 760,
+      "y": 510,
+      "width": 240,
+      "height": 75,
+      "text": "• 60% templated delivery\n• AI agent code library\n• Automated testing\n• Progress dashboard\n⏱️ Time: 40% faster",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage7"
+      ],
+      "lineHeight": 1.4
+    },
+    {
+      "id": "stage8-box",
+      "type": "rectangle",
+      "x": 1060,
+      "y": 420,
+      "width": 280,
+      "height": 180,
+      "strokeColor": "#43a047",
+      "backgroundColor": "#e8f5e9",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage8"
+      ],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 3,
+        "value": 12
+      }
+    },
+    {
+      "id": "stage8-title",
+      "type": "text",
+      "x": 1080,
+      "y": 435,
+      "width": 240,
+      "height": 35,
+      "text": "8️⃣ COMPLETION (Day 1)",
+      "fontSize": 20,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#43a047",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage8"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage8-ai",
+      "type": "text",
+      "x": 1080,
+      "y": 475,
+      "width": 240,
+      "height": 25,
+      "text": "🎯 Auto-Invoicing + Referral",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#d81b60",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage8"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "stage8-details",
+      "type": "text",
+      "x": 1080,
+      "y": 510,
+      "width": 240,
+      "height": 75,
+      "text": "• Final invoice auto-sent\n• Payment reminder sequence\n• Referral request triggered\n• Success story captured\n⏱️ Time: Instant (was 3 days)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "stage8"
+      ],
+      "lineHeight": 1.4
+    },
+    {
+      "id": "arrow1",
+      "type": "arrow",
+      "x": 380,
+      "y": 270,
+      "width": 35,
+      "height": 0,
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 2
+      },
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "arrow2",
+      "type": "arrow",
+      "x": 700,
+      "y": 270,
+      "width": 35,
+      "height": 0,
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 2
+      },
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "arrow3",
+      "type": "arrow",
+      "x": 1020,
+      "y": 270,
+      "width": 35,
+      "height": 0,
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 2
+      },
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "arrow4",
+      "type": "arrow",
+      "x": 1200,
+      "y": 365,
+      "width": 0,
+      "height": 50,
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 2
+      },
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "arrow5",
+      "type": "arrow",
+      "x": 1060,
+      "y": 510,
+      "width": 320,
+      "height": 0,
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "strokeStyle": "dashed",
+      "roundness": {
+        "type": 2
+      },
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          -320,
+          0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "arrow6",
+      "type": "arrow",
+      "x": 380,
+      "y": 510,
+      "width": 35,
+      "height": 0,
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 2
+      },
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "arrow7",
+      "type": "arrow",
+      "x": 700,
+      "y": 510,
+      "width": 35,
+      "height": 0,
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 2
+      },
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "arrow8",
+      "type": "arrow",
+      "x": 1020,
+      "y": 510,
+      "width": 35,
+      "height": 0,
+      "strokeColor": "#666666",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 2
+      },
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          35,
+          0
+        ]
+      ],
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "lastCommittedPoint": null
+    },
+    {
+      "id": "metrics-box",
+      "type": "rectangle",
+      "x": 100,
+      "y": 680,
+      "width": 1240,
+      "height": 160,
+      "strokeColor": "#1e88e5",
+      "backgroundColor": "#e3f2fd",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "metrics"
+      ],
+      "strokeStyle": "solid",
+      "roundness": {
+        "type": 3,
+        "value": 12
+      }
+    },
+    {
+      "id": "metrics-title",
+      "type": "text",
+      "x": 500,
+      "y": 700,
+      "width": 440,
+      "height": 35,
+      "text": "📊 TRANSFORMATION METRICS",
+      "fontSize": 24,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "strokeColor": "#1e88e5",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "metrics"
+      ],
+      "fontWeight": "bold"
+    },
+    {
+      "id": "metrics-row1",
+      "type": "text",
+      "x": 150,
+      "y": 750,
+      "width": 1100,
+      "height": 30,
+      "text": "⏱️ Lead Response: 24hrs → 30sec (99% faster)  |  💰 Conversion: 15% → 40% (+167%)  |  🎯 Proposal Time: 7hrs → 30min (93% faster)",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "strokeColor": "#333333",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "metrics"
+      ],
+      "lineHeight": 1.5
+    },
+    {
+      "id": "metrics-row2",
+      "type": "text",
+      "x": 180,
+      "y": 785,
+      "width": 1040,
+      "height": 30,
+      "text": "🚀 Close Rate: +40%  |  💸 Time to Payment: 7 days → 1 day  |  📈 Client Capacity: 120/yr → 1,000/yr possible",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "strokeColor": "#333333",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [
+        "metrics"
+      ],
+      "lineHeight": 1.5
+    },
+    {
+      "id": "bottom-note",
+      "type": "text",
+      "x": 350,
+      "y": 870,
+      "width": 740,
+      "height": 50,
+      "text": "🎯 Result: Same team can handle 10x more clients with higher quality\n✅ Path to $10M: 200 clients × $50K = $10M with automated efficiency",
+      "fontSize": 16,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "strokeColor": "#43a047",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "lineHeight": 1.5,
+      "fontWeight": "bold"
+    }
+  ],
+  "appState": {
+    "gridSize": null,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
