@@ -8,6 +8,10 @@
 
 ---
 
+<img width="2252" height="1408" alt="sale-tools" src="https://github.com/user-attachments/assets/a92b9e06-9484-44b5-80fb-dc6473ec5722" />
+
+
+
 ## 📋 Table of Contents
 
 - [Overview](#overview)
